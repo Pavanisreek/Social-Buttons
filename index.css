@@ -1,0 +1,64 @@
+/* Write your code here. */
+.con1 {
+  height: 100vh;
+  background-image: url("https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.con2 {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 768px) {
+  .con2 {
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+.head {
+  font-size: 35px;
+  color: #ffffff;
+  font-family: "Bree serif";
+}
+
+.but-like {
+  margin: 1rem;
+  padding: 1rem;
+  border: 0px;
+  border-radius: 15px;
+  background-color: #eab308;
+  color: #ffffff;
+  font-family: "Roboto";
+}
+
+.but-comment {
+  margin: 1rem;
+  padding: 1rem;
+  border: 0px;
+  border-radius: 15px;
+  background-color: #ffffff;
+  color: #323f4b;
+  font-family: "Roboto";
+}
+.but-share {
+  margin: 1rem;
+  padding: 1rem;
+  border: 0px;
+  border-radius: 15px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-family: "Roboto";
+}
